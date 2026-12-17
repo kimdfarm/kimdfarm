@@ -9,7 +9,7 @@ nice to meet you too
 
 
 # 완료된 프로젝트
-- 미니 프로젝트
+- ### 미니 프로젝트
   NEWS(기사 내용 수집) , QUIZ(문제 만들기) 두 MCP 도구을 결합한 slack bot 에이전트 
   [https://github.com/kimdfarm/News_quiz_by_slack]
   에이전트로 쓴 llm들 gpu 유무에 따른 모델 변화
@@ -20,7 +20,7 @@ nice to meet you too
   ####  저장소 연결으로 langraph으로 퀴즈 문제 생성
   (문제 생성 및 문제 체널 안에서 체점및 피드백)
    
-- 졸업 프로젝트
+- ### 졸업 프로젝트
   이력서, 자소서 편집 및 취업 매칭 웹사이트 프로젝트
   [https://github.com/kimdfarm/dmu_Graduation_project]
 
